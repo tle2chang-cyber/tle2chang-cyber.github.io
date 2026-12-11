@@ -9,6 +9,7 @@ Web portfolio video production, phong cách apple.com, HTML/CSS/JS thuần (khô
 - Nén media mới: `zsh tools/build-media.sh "/Users/macbook/Documents/Riêng/Port chuẩn"` (bỏ qua file đã có)
 - Xem thử: `python3 -m http.server 8000` (có sẵn trong `.claude/launch.json`)
 - Giới hạn GitHub Pages: mỗi file < 100MB, cả repo < 1GB
+- Series CSGT (15 tập, `csgt-tXX`): nén bằng `zsh tools/build-csgt.sh` (nguồn trên ổ KINGSTON). Thay bản mới: xoá file cũ trong `media/` rồi chạy lại. `media/` đã ~690MB, gần hết chỗ.
 - Hướng dẫn deploy + tên miền: `README.md`
 
 ## Trạng thái

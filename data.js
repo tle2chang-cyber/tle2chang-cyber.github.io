@@ -21,6 +21,7 @@ window.SITE = {
 
 // Danh mục — thứ tự ở đây là thứ tự hiển thị trên trang
 window.CATEGORIES = [
+  { id: "csgt",  name: "Series CSGT",  headline: "Series CSGT.",  sub: "An toàn giao thông, cùng Cảnh sát Giao thông." },
   { id: "tvc",   name: "TVC",          headline: "TVC.",          sub: "Thương hiệu, kể bằng cảm xúc." },
   { id: "film",  name: "Phim ngắn",    headline: "Phim ngắn.",    sub: "Những câu chuyện trọn vẹn trong vài phút." },
   { id: "anim",  name: "Hoạt hình",    headline: "Animated series.", sub: "Thế giới riêng, nhân vật riêng." },
@@ -31,6 +32,22 @@ window.CATEGORIES = [
 
 // Tác phẩm video. "v": true = video dọc 9:16. "feature": true = dùng làm ảnh nền cho ô danh mục
 window.WORKS = [
+  { id: "csgt-t02", cat: "csgt", title: "Vượt xe, chuyển làn trên cao tốc" },
+  { id: "csgt-t12", cat: "csgt", title: "Đèn pha gây chói: dùng sao cho đúng?" },
+  { id: "csgt-t14", cat: "csgt", title: "Xảy ra tai nạn: bạn sẽ làm gì?" },
+  { id: "csgt-t16", cat: "csgt", title: "Giao xe cho người không đủ điều kiện" },
+  { id: "csgt-t17", cat: "csgt", title: "Có giấy phép, lái được mọi loại xe?" },
+  { id: "csgt-t18", cat: "csgt", title: "Thời gian lái xe kinh doanh vận tải" },
+  { id: "csgt-t19", cat: "csgt", title: "Người nước ngoài lái xe tại Việt Nam" },
+  { id: "csgt-t20", cat: "csgt", title: "Văn hoá giao thông an toàn" },
+  { id: "csgt-t21", cat: "csgt", title: "An toàn giao thông đường thuỷ" },
+  { id: "csgt-t22", cat: "csgt", title: "Camera AI ghi nhận vi phạm" },
+  { id: "csgt-t23", cat: "csgt", title: "Dừng, đỗ xe đúng quy định" },
+  { id: "csgt-t24", cat: "csgt", title: "Chấp hành báo hiệu đường bộ", feature: true },
+  { id: "csgt-t26", cat: "csgt", title: "Điểm mù xe tải, container, xe khách" },
+  { id: "csgt-t27", cat: "csgt", title: "Mua xe mới: đăng ký trực tuyến" },
+  { id: "csgt-t28", cat: "csgt", title: "An toàn đường ngang đường sắt" },
+
   { id: "tvc-vsr",              cat: "tvc",  title: "VSR",                    feature: true },
   { id: "tvc-prepcando-series", cat: "tvc",  title: "PREPCANDO #1–3" },
   { id: "tvc-lo-trinh",         cat: "tvc",  title: "Lộ trình" },
