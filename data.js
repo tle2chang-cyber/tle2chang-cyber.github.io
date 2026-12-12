@@ -62,6 +62,8 @@ window.WORKS = [
   { id: "ai-skoda",             cat: "ai",   title: "Skoda Kodiaq",           feature: true },
   { id: "ai-thu",               cat: "ai",   title: "Võ Lâm Chi Mệnh — Thần Thú" },
   { id: "ai-lms",                cat: "ai",   title: "Võ Lâm Cửu Mệnh — Lý Mạc Sầu" },
+  { id: "ai-vlcm-1",             cat: "ai",   title: "Võ Lâm Cửu Mệnh — Tập 1" },
+  { id: "ai-vlcm-2",             cat: "ai",   title: "Võ Lâm Cửu Mệnh — Tập 2" },
   { id: "ai-hmmh",              cat: "ai",   title: "Hmmh — Fashion" },
   { id: "ai-xanhsm",            cat: "ai",   title: "Xanh SM" },
   { id: "ai-coloa",             cat: "ai",   title: "Cổ Loa" },

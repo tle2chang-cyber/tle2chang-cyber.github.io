@@ -90,7 +90,7 @@
   }
 
   // ---- Lưới tác phẩm + bộ lọc
-  const DURS = {"csgt-t02":187,"csgt-t12":239,"csgt-t14":239,"csgt-t16":226,"csgt-t17":240,"csgt-t18":239,"csgt-t19":193,"csgt-t20":192,"csgt-t21":228,"csgt-t22":213,"csgt-t23":231,"csgt-t24":226,"csgt-t26":160,"csgt-t27":180,"csgt-t28":184,"tvc-vsr":96,"tvc-lo-trinh":58,"tvc-hanh-trinh":65,"tvc-prepcando-series":85,"film-kb1":183,"film-kb2":213,"anim-pte-1":92,"anim-pte-2":102,"ai-skoda":30,"ai-xanhsm":30,"ai-thu":91,"ai-lms":74,"ai-hmmh":30,"ai-coloa":74,"ai-wuxia-1":20,"ai-wuxia-2":15,"ai-wuxia-3":16,"ai-dog-robot":6,"ai-balloon-1":4,"ai-balloon-2":4,"mg-lig-1":38,"mg-lig-2":33,"th-zen-4":125,"th-zen-8":78};
+  const DURS = {"csgt-t02":187,"csgt-t12":239,"csgt-t14":239,"csgt-t16":226,"csgt-t17":240,"csgt-t18":239,"csgt-t19":193,"csgt-t20":192,"csgt-t21":228,"csgt-t22":213,"csgt-t23":231,"csgt-t24":226,"csgt-t26":160,"csgt-t27":180,"csgt-t28":184,"tvc-vsr":96,"tvc-lo-trinh":58,"tvc-hanh-trinh":65,"tvc-prepcando-series":85,"film-kb1":183,"film-kb2":213,"anim-pte-1":92,"anim-pte-2":102,"ai-skoda":30,"ai-xanhsm":30,"ai-thu":91,"ai-lms":74,"ai-vlcm-1":73,"ai-vlcm-2":81,"ai-hmmh":30,"ai-coloa":74,"ai-wuxia-1":20,"ai-wuxia-2":15,"ai-wuxia-3":16,"ai-dog-robot":6,"ai-balloon-1":4,"ai-balloon-2":4,"mg-lig-1":38,"mg-lig-2":33,"th-zen-4":125,"th-zen-8":78};
   const fmt = s => s ? `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}` : "";
 
   const grid = $("#worksGrid"), filters = $("#filters");

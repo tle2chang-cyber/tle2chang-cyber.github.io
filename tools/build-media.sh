@@ -34,6 +34,8 @@ vid "AI/XanhSM_FN.mp4" ai-xanhsm
 vid "../CMplay/Thú/PJ/Video_Thu_D2.mp4" ai-thu
 vid "../Hmmh/Hmmh_d2.mp4" ai-hmmh
 vid "../CMplay/Lý Mạc Sầu/EP/LMS_FINAL.mp4" ai-lms
+vid "../CMplay/Gửi website/VLCM_Tap1_DEMO.mp4" ai-vlcm-1
+vid "../CMplay/Gửi website/VLCM_Tap2_DEMO.mp4" ai-vlcm-2
 vid "AI/CoLoa_AI_D1.mp4" ai-coloa
 vid "AI/Wuxia1.mp4" ai-wuxia-1
 vid "AI/Wuxia2.mp4" ai-wuxia-2
