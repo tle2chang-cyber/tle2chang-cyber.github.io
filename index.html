@@ -1,97 +1,108 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portfolio — Video Production</title>
-  <meta name="description" content="Portfolio video production: TVC, phim ngắn, hoạt hình, AI video, motion graphic.">
+  <title>Thang Le — Video Production Lead &amp; AI Video Director</title>
+  <meta name="description" content="End-to-end commercial filmmaking, AI-native video ads (Dreamina, Seedance 2.6, HappyWan, Veo), TVCs, motion graphics, DaVinci DI color, Blender 3D, and post-production automation.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Portfolio — Video Production">
-  <meta property="og:image" content="media/poster/tvc-vsr.jpg">
-  <meta property="og:description" content="Video production trọn gói: TVC, phim ngắn, hoạt hình, AI video, motion graphic.">
+  <meta property="og:url" content="https://tle2chang-cyber.github.io/">
+  <meta property="og:title" content="Thang Le — Video Production Lead &amp; AI Video Director">
+  <meta property="og:image" content="https://tle2chang-cyber.github.io/media/poster/ai-skoda.jpg">
+  <meta property="og:description" content="49+ productions: AI-native commercials &amp; performance ads, brand TVCs, 15-episode national series, motion graphics, VFX &amp; creative automation. Available for global remote roles.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Thang Le — Video Production Lead &amp; AI Video Director">
+  <meta name="twitter:description" content="Commercial filmmaking, AI-native video ads, TVCs, motion graphics &amp; post-production automation.">
+  <meta name="twitter:image" content="https://tle2chang-cyber.github.io/media/poster/ai-skoda.jpg">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23fff'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=202612162111">
+  <link rel="stylesheet" href="styles.css?v=202612291500">
 </head>
 <body>
 
 <nav class="nav" id="nav">
   <div class="nav-inner">
-    <a href="#top" class="brand" data-site="name"></a>
+    <a href="#top" class="brand" id="navBrand">Thang Le</a>
     <ul class="nav-links" id="navLinks"></ul>
-    <a href="#contact" class="nav-cta">Liên hệ</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Mở menu"><span></span><span></span></button>
+    <div class="nav-actions">
+      <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="vi" aria-pressed="false">VI</button>
+      </div>
+      <a href="#contact" class="nav-cta" id="navCta">Contact</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span></button>
   </div>
 </nav>
 
 <main id="top">
   <!-- HERO -->
   <section class="hero">
-    <video class="hero-video" src="media/reel.mp4" poster="media/poster/tvc-vsr.jpg" autoplay muted loop playsinline></video>
+    <video class="hero-video" id="heroVideo" src="media/reel.mp4" poster="media/poster/ai-skoda.jpg" autoplay muted loop playsinline></video>
     <div class="hero-shade"></div>
-    <div class="hero-copy reveal">
-      <p class="eyebrow" data-site="role"></p>
-      <h1 data-site="tagline"></h1>
-      <p class="lede" data-site="intro"></p>
+    <div class="hero-copy reveal in">
+      <p class="eyebrow" id="heroRole"></p>
+      <h1 id="heroTagline"></h1>
+      <p class="lede" id="heroIntro"></p>
       <div class="links">
-        <a href="#works" class="btn">Xem tác phẩm</a>
-        <a href="#contact" class="link">Liên hệ hợp tác <span>›</span></a>
+        <button type="button" class="btn" id="watchReelBtn"></button>
+        <a href="#works" class="link" id="heroWorksLink"></a>
+        <a href="#contact" class="link" id="heroContactLink"></a>
       </div>
+      <p class="hero-meta" id="heroMeta"></p>
     </div>
   </section>
 
-  <!-- TILES (kiểu apple.com) -->
+  <!-- TILES (Apple-style showcases) -->
   <section class="tiles" id="tiles"></section>
   <section class="grid-tiles" id="gridTiles"></section>
 
-  <!-- TẤT CẢ TÁC PHẨM -->
+  <!-- SELECTED & ALL WORKS -->
   <section class="works" id="works">
     <div class="section-head reveal">
-      <h2>Tất cả tác phẩm.</h2>
-      <p>Chọn một danh mục để lọc. Bấm vào để xem.</p>
+      <h2 id="worksHeading"></h2>
+      <p id="worksSub"></p>
     </div>
     <div class="seg" id="filters" role="tablist"></div>
     <div class="works-grid" id="worksGrid"></div>
   </section>
 
-  <!-- ẢNH -->
+  <!-- PHOTOGRAPHY -->
   <section class="photos" id="photos">
     <div class="section-head reveal">
-      <h2>Ảnh.</h2>
-      <p>Chụp kiến trúc, không gian và nội thất.</p>
+      <h2 id="photosHeading"></h2>
+      <p id="photosSub"></p>
     </div>
     <div class="seg" id="photoFilters" role="tablist"></div>
     <div class="masonry" id="photoGrid"></div>
   </section>
 
-  <!-- GIỚI THIỆU -->
+  <!-- ABOUT -->
   <section class="about" id="about">
     <div class="about-inner">
       <figure class="about-photo reveal"><img id="aboutPhoto" alt="" loading="lazy"></figure>
       <div class="about-copy reveal">
-        <p class="eyebrow">Giới thiệu</p>
+        <p class="eyebrow" id="aboutEyebrow"></p>
         <h2 id="aboutTitle"></h2>
         <p class="lede" id="aboutText"></p>
-        <div class="stats">
-          <div><strong id="statYears"></strong><span>năm kinh nghiệm</span></div>
-          <div><strong id="statWorks"></strong><span>tác phẩm tiêu biểu</span></div>
-          <div><strong>A–Z</strong><span>từ tiền kỳ đến hậu kỳ</span></div>
-        </div>
+        <ul class="highlights" id="aboutHighlights"></ul>
+        <div class="stats" id="aboutStats"></div>
         <ul class="skills" id="aboutSkills"></ul>
       </div>
     </div>
   </section>
 
-  <!-- LIÊN HỆ -->
+  <!-- CONTACT -->
   <section class="contact" id="contact">
     <div class="reveal">
-      <p class="eyebrow">Hợp tác</p>
-      <h2>Có một câu chuyện cần kể?</h2>
-      <p class="lede">Gửi brief, ngân sách và thời gian dự kiến — mình sẽ phản hồi trong 24 giờ.</p>
+      <p class="eyebrow" id="contactEyebrow"></p>
+      <h2 id="contactHeading"></h2>
+      <p class="lede" id="contactText"></p>
+      <p class="tz-badge" id="contactTz"></p>
       <div class="links center">
-        <a class="btn" id="mailBtn" href="#">Gửi email</a>
+        <a class="btn" id="mailBtn" href="#"></a>
         <a class="link" id="phoneLink" href="#"></a>
       </div>
       <ul class="socials" id="socials"></ul>
@@ -101,22 +112,22 @@
 
 <footer class="footer">
   <div class="footer-inner">
-    <p>Toàn bộ video và hình ảnh trên trang thuộc bản quyền của tác giả và khách hàng tương ứng. Không sử dụng lại khi chưa được phép.</p>
+    <p id="footerNotice"></p>
     <hr>
-    <p>© <span id="year"></span> <span data-site="name"></span>. <span data-site="role"></span>.</p>
+    <p>&copy; <span id="year"></span> <span id="footerOwner"></span></p>
   </div>
 </footer>
 
-<!-- TRÌNH XEM VIDEO / ẢNH -->
+<!-- LIGHTBOX -->
 <div class="lightbox" id="lightbox" hidden>
-  <button class="lb-close" id="lbClose" aria-label="Đóng">✕</button>
-  <button class="lb-nav prev" id="lbPrev" aria-label="Trước">‹</button>
-  <button class="lb-nav next" id="lbNext" aria-label="Sau">›</button>
+  <button class="lb-close" id="lbClose" aria-label="Close">&#10005;</button>
+  <button class="lb-nav prev" id="lbPrev" aria-label="Previous">&lsaquo;</button>
+  <button class="lb-nav next" id="lbNext" aria-label="Next">&rsaquo;</button>
   <figure class="lb-stage" id="lbStage"></figure>
   <figcaption class="lb-cap" id="lbCap"></figcaption>
 </div>
 
-<script src="data.js?v=202612162111"></script>
-<script src="app.js?v=202612162111"></script>
+<script src="data.js?v=202612291500"></script>
+<script src="app.js?v=202612291500"></script>
 </body>
 </html>
